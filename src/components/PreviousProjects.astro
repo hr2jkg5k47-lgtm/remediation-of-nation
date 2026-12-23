@@ -1,12 +1,5 @@
 ---
 import Section from "./Section.astro";
-const focus = [
-  "The affective texture of postwar broadcasting: sound, voice, and atmosphere as historical evidence",
-  "Radio scheduling as a technology of collective time",
-  "Continuities and ruptures between wartime and postwar media practice",
-  "Nationhood as a media-cultural form rather than a given category",
-];
-
 type OutputItem = {
   date: string;
   kind: string;
@@ -67,24 +60,14 @@ const outputs: OutputItem[] = [
       </p>
       <p>
         Through close attention to programming, voice, scheduling, and sonic atmosphere, the
-        project asked how broadcasting helped to organise affect, memory, and belonging in a
-        country negotiating both rupture and continuity after 1945. Rather than treating radio
-        as a neutral channel, the study read it as a medium in which "the nation" was rehearsed
-        daily — through rhythms of address, modes of listening, and the temporal architectures
-        of the programme schedule.
+        project asked how radio helped to organise affect, memory, and belonging in a country
+        negotiating both rupture and continuity after 1945. It traced these ruptures and
+        continuities in media practice itself, from wartime into the postwar years. Rather than
+        treating radio as a neutral channel, or nationhood as a given category, the study read
+        radio as a medium in which "the nation" was rehearsed daily — through rhythms of address,
+        modes of listening, and the temporal architectures of the programme schedule, itself a
+        technology of collective time.
       </p>
-    </div>
-
-    <div>
-      <p class="text-xs uppercase tracking-[0.2em] text-[color:var(--color-muted)] mb-4">Focal Points</p>
-      <ul class="space-y-3 max-w-2xl">
-        {focus.map((f) => (
-          <li class="flex gap-4 text-[17px] leading-relaxed">
-            <span class="text-[color:var(--color-accent)] mt-2 w-1.5 h-1.5 rounded-full bg-[color:var(--color-accent)] shrink-0"></span>
-            <span>{f}</span>
-          </li>
-        ))}
-      </ul>
     </div>
 
     {outputs.length > 0 && (
