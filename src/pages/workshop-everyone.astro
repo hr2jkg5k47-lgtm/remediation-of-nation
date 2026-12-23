@@ -72,21 +72,21 @@ import "../styles/global.css";
           <em>tfm-j</em>, and the workshop is conceived as the first part of a longer conversation, to be
           continued in further rounds.
         </p>
-        <div class="mt-8 relative" id="slideshow">
+        <div class="mt-8 relative mx-auto max-w-2xl" id="slideshow">
           <div class="overflow-hidden rounded-sm">
             <div class="flex transition-transform duration-700 ease-in-out" id="slides">
-              <img src="/images/workshop/01-panel.jpg" alt="Panel discussion" class="w-full shrink-0 aspect-[3/2] object-cover" />
-              <img src="/images/workshop/02-conversation.jpg" alt="Two participants in conversation" class="w-full shrink-0 aspect-[3/2] object-cover" />
-              <img src="/images/workshop/03-discussion.jpg" alt="Panelists in discussion" class="w-full shrink-0 aspect-[3/2] object-cover" />
-              <img src="/images/workshop/04-panel-wide.jpg" alt="Panel with audience" class="w-full shrink-0 aspect-[3/2] object-cover" />
-              <img src="/images/workshop/05-speaker-green.jpg" alt="Speaker presenting" class="w-full shrink-0 aspect-[3/2] object-cover" />
-              <img src="/images/workshop/06-trio.jpg" alt="Three panelists" class="w-full shrink-0 aspect-[3/2] object-cover" />
-              <img src="/images/workshop/07-speaker-blazer.jpg" alt="Speaker gesturing" class="w-full shrink-0 aspect-[3/2] object-cover" />
-              <img src="/images/workshop/08-audience.jpg" alt="Audience members engaging" class="w-full shrink-0 aspect-[3/2] object-cover" />
-              <img src="/images/workshop/09-speaker-jacket.jpg" alt="Speaker in discussion" class="w-full shrink-0 aspect-[3/2] object-cover" />
-              <img src="/images/workshop/10-beard.jpg" alt="Participant speaking" class="w-full shrink-0 aspect-[3/2] object-cover" />
-              <img src="/images/workshop/11-group.jpg" alt="Group of participants" class="w-full shrink-0 aspect-[3/2] object-cover" />
-              <img src="/images/workshop/12-redhair.jpg" alt="Participant making a point" class="w-full shrink-0 aspect-[3/2] object-cover" />
+              <img src="/images/workshop/01-panel.jpg" alt="Panel discussion" class="w-full shrink-0 aspect-[3/2] object-contain" />
+              <img src="/images/workshop/02-conversation.jpg" alt="Two participants in conversation" class="w-full shrink-0 aspect-[3/2] object-contain" />
+              <img src="/images/workshop/03-discussion.jpg" alt="Panelists in discussion" class="w-full shrink-0 aspect-[3/2] object-contain" />
+              <img src="/images/workshop/04-panel-wide.jpg" alt="Panel with audience" class="w-full shrink-0 aspect-[3/2] object-contain" />
+              <img src="/images/workshop/05-speaker-green.jpg" alt="Speaker presenting" class="w-full shrink-0 aspect-[3/2] object-contain" />
+              <img src="/images/workshop/06-trio.jpg" alt="Three panelists" class="w-full shrink-0 aspect-[3/2] object-contain" />
+              <img src="/images/workshop/07-speaker-blazer.jpg" alt="Speaker gesturing" class="w-full shrink-0 aspect-[3/2] object-contain" />
+              <img src="/images/workshop/08-audience.jpg" alt="Audience members engaging" class="w-full shrink-0 aspect-[3/2] object-contain" />
+              <img src="/images/workshop/09-speaker-jacket.jpg" alt="Speaker in discussion" class="w-full shrink-0 aspect-[3/2] object-contain" />
+              <img src="/images/workshop/10-beard.jpg" alt="Participant speaking" class="w-full shrink-0 aspect-[3/2] object-contain" />
+              <img src="/images/workshop/11-group.jpg" alt="Group of participants" class="w-full shrink-0 aspect-[3/2] object-contain" />
+              <img src="/images/workshop/12-redhair.jpg" alt="Participant making a point" class="w-full shrink-0 aspect-[3/2] object-contain" />
             </div>
           </div>
           <button id="prev" class="absolute left-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-white/80 hover:bg-white text-[color:var(--color-ink)] flex items-center justify-center shadow-sm transition-colors" aria-label="Previous">
@@ -97,7 +97,7 @@ import "../styles/global.css";
           </button>
           <div class="flex justify-center gap-1.5 mt-4" id="dots"></div>
         </div>
-        <p class="mt-3 text-xs text-[color:var(--color-muted)]">Photos: eSeL.at – Robert Puteanu</p>
+        <p class="mt-3 mx-auto max-w-2xl text-xs text-[color:var(--color-muted)]">Photos: eSeL.at – Robert Puteanu</p>
         <script>
           const slides = document.getElementById('slides');
           const imgs = slides.querySelectorAll('img');
